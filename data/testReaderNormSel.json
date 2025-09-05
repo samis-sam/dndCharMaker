@@ -1,0 +1,38 @@
+{
+    "characters": [
+        {
+            "name": "Frank Ocean",
+            "charClass": "Wizard",
+            "xp": 200,
+            "inventory": [
+                {
+                    "name": "New Music",
+                    "desc": "Yess!",
+                    "value": 999
+                }
+            ]
+        },
+        {
+            "name": "Bill",
+            "charClass": "Fighter",
+            "xp": 50,
+            "inventory": [
+                {
+                    "name": "Car",
+                    "desc": "An entire car?",
+                    "value": 10000
+                },
+                {
+                    "name": "Car",
+                    "desc": "Another car!?",
+                    "value": 1
+                },
+                {
+                    "name": "Car Keys",
+                    "desc": "Fair enough",
+                    "value": 10
+                }
+            ]
+        }
+    ]
+}

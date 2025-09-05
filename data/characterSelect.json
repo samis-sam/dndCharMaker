@@ -1,0 +1,36 @@
+{"characters": [
+    {
+        "name": "Larry",
+        "xp": 0,
+        "charClass": "Fighter",
+        "inventory": [
+            {
+                "name": "Sword",
+                "value": 1000,
+                "desc": "Heavy"
+            },
+            {
+                "name": "Helmet",
+                "value": 10,
+                "desc": "A well made helmet."
+            }
+        ]
+    },
+    {
+        "name": "Barry",
+        "xp": 1000,
+        "charClass": "Wizard",
+        "inventory": [
+            {
+                "name": "Staff",
+                "value": 777,
+                "desc": "A powerful crystal staff"
+            },
+            {
+                "name": "Gold",
+                "value": 10,
+                "desc": "Gold coins"
+            }
+        ]
+    }
+]}

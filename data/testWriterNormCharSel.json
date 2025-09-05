@@ -1,0 +1,29 @@
+{"characters": [
+    {
+        "name": "Gary",
+        "xp": 10,
+        "charClass": "Fighter",
+        "inventory": [{
+            "name": "Sword",
+            "value": 50,
+            "desc": "Shiny!"
+        }]
+    },
+    {
+        "name": "Mark",
+        "xp": 50,
+        "charClass": "Thief",
+        "inventory": [
+            {
+                "name": "Gold",
+                "value": 800,
+                "desc": "This is heavy!"
+            },
+            {
+                "name": "Rocks",
+                "value": 20,
+                "desc": "This is even heavier"
+            }
+        ]
+    }
+]}
